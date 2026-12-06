@@ -1,0 +1,327 @@
+
+/* =========================================================
+   PERSONAL PORTFOLIO
+   DARK & LIGHT MODE REFINEMENTS
+   Version: 1.0.0
+
+   Theme:
+   - Dark Mode
+   - Light Mode
+
+   Note:
+   Main theme variables are defined in style.css.
+========================================================= */
+
+
+/* =========================================================
+   01. THEME TRANSITIONS
+========================================================= */
+
+html {
+    color-scheme: light;
+}
+
+html[data-bs-theme="dark"] {
+    color-scheme: dark;
+}
+
+body,
+.navbar,
+.navbar-brand,
+.nav-link,
+.card,
+.project-card,
+.skill-card,
+.about-card,
+.about-info-card,
+.creative-feature-card,
+.creative-video-card,
+.timeline-content,
+.achievement-card,
+.contact-card,
+.footer,
+.modal-content,
+.form-control,
+.form-select,
+.dropdown-menu,
+.dropdown-item,
+.btn,
+.filter-btn {
+    transition:
+        background-color 250ms ease,
+        color 250ms ease,
+        border-color 250ms ease,
+        box-shadow 250ms ease;
+}
+
+
+/* =========================================================
+   02. DARK MODE
+========================================================= */
+
+html[data-bs-theme="dark"] {
+    --accent-readable: #B8F36B;
+
+
+    /* Navbar */
+
+    .navbar {
+        background-color: rgba(17, 19, 17, 0.92);
+        border-color: var(--border-color);
+    }
+
+    .navbar .nav-link {
+        color: var(--text-secondary);
+    }
+
+    .navbar .nav-link:hover,
+    .navbar .nav-link.active {
+        color: var(--text-primary);
+    }
+
+    .navbar-toggler {
+        border-color: var(--border-color);
+    }
+
+    .navbar-toggler-icon {
+        filter: invert(1);
+    }
+
+
+    /* Dropdown */
+
+    .dropdown-menu {
+        background-color: var(--surface);
+        border-color: var(--border-color);
+    }
+
+    .dropdown-item {
+        color: var(--text-primary);
+    }
+
+    .dropdown-item:hover,
+    .dropdown-item:focus {
+        background-color: var(--surface-hover);
+        color: var(--text-primary);
+    }
+
+
+    /* Form */
+
+    .form-control,
+    .form-select {
+        background-color: var(--surface);
+        border-color: var(--border-color);
+        color: var(--text-primary);
+    }
+
+    .form-control::placeholder {
+        color: var(--text-muted);
+    }
+
+    .form-control:focus,
+    .form-select:focus {
+        background-color: var(--surface);
+        border-color: var(--accent);
+        color: var(--text-primary);
+        box-shadow: 0 0 0 0.2rem rgba(184, 243, 107, 0.12);
+    }
+
+    .form-control:disabled,
+    .form-select:disabled {
+        background-color: var(--bg-secondary);
+    }
+
+
+    /* Bootstrap Cards */
+
+    .card {
+        background-color: var(--surface);
+        border-color: var(--border-color);
+        color: var(--text-primary);
+    }
+
+
+    /* Modal */
+
+    .modal-content {
+        background-color: var(--surface);
+        border-color: var(--border-color);
+        color: var(--text-primary);
+    }
+
+    .modal-header,
+    .modal-footer {
+        border-color: var(--border-color);
+    }
+
+    .btn-close {
+        filter: invert(1) grayscale(100%) brightness(200%);
+    }
+
+
+    /* Buttons */
+
+    .btn-outline-secondary {
+        border-color: var(--border-color);
+        color: var(--text-secondary);
+    }
+
+    .btn-outline-secondary:hover {
+        background-color: var(--surface-hover);
+        border-color: var(--border-color);
+        color: var(--text-primary);
+    }
+
+
+    /* Text Selection */
+
+    ::selection {
+        background-color: var(--accent);
+        color: #111311;
+    }
+}
+
+
+/* =========================================================
+   03. LIGHT MODE
+========================================================= */
+
+html[data-bs-theme="light"] {
+    --accent-readable: #52752B;
+
+    /* Navbar */
+
+.navbar {
+    background-color: var(--navbar-bg);
+    border-color: var(--border-color);
+}
+
+    .navbar .nav-link {
+        color: var(--text-secondary);
+    }
+
+    .navbar .nav-link:hover,
+    .navbar .nav-link.active {
+        color: var(--text-primary);
+    }
+
+    .navbar-toggler {
+        border-color: var(--border-color);
+    }
+
+    .navbar-toggler-icon {
+        filter: none;
+    }
+
+
+    /* Dropdown */
+
+    .dropdown-menu {
+        background-color: var(--surface);
+        border-color: var(--border-color);
+    }
+
+    .dropdown-item {
+        color: var(--text-primary);
+    }
+
+    .dropdown-item:hover,
+    .dropdown-item:focus {
+        background-color: var(--surface-hover);
+        color: var(--text-primary);
+    }
+
+
+    /* Form */
+
+    .form-control,
+    .form-select {
+        background-color: var(--surface);
+        border-color: var(--border-color);
+        color: var(--text-primary);
+    }
+
+    .form-control::placeholder {
+        color: var(--text-muted);
+    }
+
+    .form-control:focus,
+    .form-select:focus {
+        background-color: var(--surface);
+        border-color: var(--accent);
+        color: var(--text-primary);
+        box-shadow: 0 0 0 0.2rem rgba(184, 243, 107, 0.18);
+    }
+
+
+    /* Bootstrap Cards */
+
+    .card {
+        background-color: var(--surface);
+        border-color: var(--border-color);
+        color: var(--text-primary);
+    }
+
+
+    /* Modal */
+
+    .modal-content {
+        background-color: var(--surface);
+        border-color: var(--border-color);
+        color: var(--text-primary);
+    }
+
+    .modal-header,
+    .modal-footer {
+        border-color: var(--border-color);
+    }
+
+    .btn-close {
+        filter: none;
+    }
+
+
+    /* Buttons */
+
+    .btn-outline-secondary {
+        border-color: var(--border-color);
+        color: var(--text-secondary);
+    }
+
+    .btn-outline-secondary:hover {
+        background-color: var(--surface-hover);
+        border-color: var(--border-color);
+        color: var(--text-primary);
+    }
+
+
+    /* Text Selection */
+
+    ::selection {
+        background-color: var(--accent);
+        color: #111311;
+    }
+}
+
+
+/* =========================================================
+   04. ACCESSIBILITY
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+}
+
+
+/* =========================================================
+   END OF DARK MODE STYLESHEET
+========================================================= */

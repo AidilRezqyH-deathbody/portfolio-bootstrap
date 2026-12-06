@@ -1,0 +1,1244 @@
+
+/* =========================================================
+   AIDIL REZQY HADIANSYAH
+   MODERN DEVELOPER PORTFOLIO
+   RESPONSIVE STYLESHEET
+   Version: 1.0.0
+========================================================= */
+
+
+/* =========================================================
+   01. LARGE DESKTOP
+   Screen: 1200px and above
+========================================================= */
+
+@media (min-width: 1200px) {
+
+    .container {
+        max-width: 1140px;
+    }
+
+    .hero-section {
+        min-height: 100vh;
+    }
+
+    .hero-image-wrapper {
+        max-width: 400px;
+    }
+
+}
+
+
+/* =========================================================
+   02. LAPTOP / SMALL DESKTOP
+   Screen: 992px - 1199px
+========================================================= */
+
+@media (max-width: 1199.98px) {
+
+    :root {
+        --section-space: 95px;
+    }
+
+    .container {
+        max-width: 960px;
+    }
+
+    .navbar .nav-link {
+        padding-left: 9px !important;
+        padding-right: 9px !important;
+
+        font-size: 11px;
+    }
+
+    .hero-title {
+        font-size: clamp(48px, 6vw, 65px);
+    }
+
+    .hero-image-wrapper {
+        max-width: 350px;
+    }
+
+    .skill-card {
+        padding: 25px;
+    }
+
+    .project-content {
+        padding: 22px;
+    }
+
+}
+
+
+
+/* =========================================================
+   RESPONSIVE NAVBAR
+   Tablet, Portrait & Mobile
+========================================================= */
+
+
+/* TABLET & BELOW */
+@media (max-width: 991.98px) {
+
+    .navbar {
+        min-height: var(--navbar-height);
+    }
+
+    .navbar-collapse {
+        padding: 18px 0 16px;
+    }
+
+    .navbar-nav {
+        gap: 4px;
+        width: 100%;
+    }
+
+    .navbar .nav-link {
+        display: block;
+        padding: 11px 14px !important;
+        border-radius: 10px;
+        font-size: 13px;
+    }
+
+    .navbar .nav-link:hover,
+    .navbar .nav-link.active {
+        background: var(--surface);
+    }
+
+    .navbar-actions {
+        display: flex;
+        align-items: center;
+        gap: 10px !important;
+        padding-top: 15px;
+        border-top: 1px solid var(--border-color);
+    }
+
+    .navbar-toggler {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 42px;
+        height: 42px;
+        padding: 0;
+        border-radius: 10px;
+    }
+
+    .navbar-toggler svg {
+        width: 21px;
+        height: 21px;
+    }
+}
+
+
+/* TABLET PORTRAIT */
+@media (max-width: 767.98px) {
+
+    .navbar-brand {
+        font-size: 14px;
+    }
+
+    .brand-logo-image {
+        width: 34px;
+        height: 34px;
+        object-fit: contain;
+    }
+
+    .navbar-collapse {
+        padding-top: 16px;
+    }
+
+    .navbar-nav {
+        gap: 3px;
+    }
+
+    .navbar .nav-link {
+        padding: 12px 13px !important;
+        font-size: 13px;
+    }
+
+    .navbar-actions {
+        padding-top: 14px;
+    }
+}
+
+
+/* MOBILE */
+@media (max-width: 575.98px) {
+
+    .navbar {
+        min-height: 68px;
+    }
+
+    .navbar > .container {
+        flex-wrap: wrap;
+    }
+
+    .navbar-brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 9px;
+        min-width: 0;
+        max-width: calc(100% - 55px);
+        font-size: 12px;
+        letter-spacing: -0.3px;
+    }
+
+    .brand-logo-image {
+        width: 32px;
+        height: 32px;
+        flex-shrink: 0;
+    }
+
+    .navbar-brand > span {
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    .navbar-toggler {
+        width: 39px;
+        height: 39px;
+        padding: 0;
+        flex-shrink: 0;
+    }
+
+    .navbar-toggler svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    .navbar-collapse {
+        flex-basis: 100%;
+        width: 100%;
+        padding-top: 15px;
+        padding-bottom: 12px;
+    }
+
+    .navbar-nav {
+        width: 100%;
+        gap: 3px;
+    }
+
+    .navbar .nav-link {
+        padding: 11px 13px !important;
+        font-size: 13px;
+        border-radius: 9px;
+    }
+
+    .navbar-actions {
+        width: 100%;
+        padding-top: 14px;
+        gap: 9px !important;
+    }
+
+    .language-toggle,
+    .theme-toggle {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 38px;
+        height: 38px;
+        padding: 0 10px;
+    }
+}
+
+
+/* =========================================================
+   HERO SECTION - RESPONSIVE
+========================================================= */
+
+
+/* TABLET & BELOW */
+@media (max-width: 991.98px) {
+
+    .hero-section {
+        min-height: auto;
+        padding-top: 135px;
+        padding-bottom: 75px;
+    }
+
+    .hero-section .row {
+        text-align: center;
+    }
+
+    .hero-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-title {
+        font-size: clamp(43px, 6vw, 58px);
+        letter-spacing: -2.5px;
+    }
+
+    .hero-subtitle {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero-description {
+        max-width: 620px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-meta {
+        justify-content: center;
+    }
+
+    .hero-actions {
+        justify-content: center;
+        width: 100%;
+    }
+
+    /* Social Media */
+    .hero-actions .social-links {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    /* Profile Image */
+    .hero-image-wrapper {
+        width: 100%;
+        max-width: 320px;
+        margin: 20px auto 0;
+    }
+
+    .hero-floating-card {
+        left: 0;
+        bottom: 35px;
+    }
+}
+
+
+/* TABLET PORTRAIT */
+@media (max-width: 767.98px) {
+
+    .hero-section {
+        padding-top: 120px;
+        padding-bottom: 65px;
+    }
+
+    .hero-title {
+        font-size: clamp(42px, 9vw, 56px);
+        letter-spacing: -2px;
+    }
+
+    .hero-subtitle {
+        font-size: 13px;
+        gap: 8px;
+    }
+
+    .hero-description {
+        max-width: 520px;
+        font-size: 13px;
+        line-height: 1.85;
+    }
+
+    .hero-meta {
+        gap: 15px !important;
+        font-size: 12px;
+    }
+
+    .hero-actions .social-links {
+        gap: 13px;
+    }
+
+    .hero-image-wrapper {
+        max-width: 300px;
+        margin-top: 20px;
+    }
+
+    .hero-floating-card {
+        left: -5px;
+        bottom: 35px;
+        padding: 10px 13px;
+    }
+
+    .hero-floating-card strong {
+        font-size: 11px;
+    }
+
+    .hero-floating-card small {
+        font-size: 9px;
+    }
+}
+
+
+/* MOBILE */
+@media (max-width: 575.98px) {
+
+    .hero-section {
+        padding-top: 110px;
+        padding-bottom: 55px;
+    }
+
+    .hero-greeting {
+        font-size: 12px;
+    }
+
+    .hero-title {
+        font-size: clamp(36px, 10vw, 47px);
+        letter-spacing: -1.8px;
+        line-height: 1.12;
+    }
+
+    .hero-subtitle {
+        font-size: 11px;
+        gap: 7px;
+        line-height: 1.7;
+    }
+
+    .hero-divider {
+        opacity: 0.5;
+    }
+
+    .hero-description {
+        max-width: 100%;
+        font-size: 12px;
+        line-height: 1.85;
+    }
+
+    .hero-meta {
+        justify-content: center;
+        gap: 12px !important;
+        font-size: 10px;
+    }
+
+    .hero-actions {
+        width: 100%;
+        justify-content: center;
+    }
+
+    /* Social Media */
+    .hero-actions .social-links {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 12px;
+        width: 100%;
+    }
+
+    .hero-actions .social-link {
+        flex-shrink: 0;
+    }
+
+    /* Profile Image */
+    .hero-image-wrapper {
+        max-width: 260px;
+        margin: 15px auto 0;
+    }
+
+    .hero-image {
+        border-radius: 24px;
+    }
+
+    .hero-image-decoration {
+        border-radius: 30px;
+    }
+
+    /* Floating Card */
+    .hero-floating-card {
+        left: -5px;
+        bottom: 25px;
+        gap: 8px;
+        padding: 9px 11px;
+    }
+
+    .floating-icon {
+        width: 33px;
+        height: 33px;
+    }
+
+    .floating-icon svg {
+        width: 17px;
+        height: 17px;
+    }
+
+    .hero-floating-card strong {
+        font-size: 10px;
+    }
+
+    .hero-floating-card small {
+        font-size: 9px;
+    }
+}
+
+/* =========================================================
+   07. LANDSCAPE MOBILE
+========================================================= */
+
+@media (max-height: 500px) and (orientation: landscape) {
+
+    .hero-section {
+        min-height: auto;
+
+        padding-top: 120px;
+        padding-bottom: 55px;
+    }
+
+    .hero-image-wrapper {
+        max-width: 220px;
+    }
+
+}
+
+
+/* =========================================================
+   08. REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    .project-card,
+    .skill-card,
+    .creative-feature-card,
+    .creative-video-card,
+    .btn,
+    .hero-actions .social-link {
+    transition: none !important;
+}
+
+}
+
+
+/* =========================================================
+   ABOUT SECTION - RESPONSIVE
+========================================================= */
+
+/* TABLET & BELOW */
+@media (max-width: 991.98px) {
+
+    .about-card,
+    .about-info-card {
+        padding: 28px;
+    }
+
+    .about-card h3 {
+        font-size: 19px;
+        line-height: 1.5;
+    }
+
+    .about-card p {
+        font-size: 13px;
+        line-height: 1.85;
+    }
+
+    .about-info-card {
+        height: 100%;
+        gap: 22px;
+    }
+
+    .info-item {
+        gap: 10px;
+    }
+
+    .info-item strong {
+        font-size: 13px;
+    }
+}
+
+/* TABLET PORTRAIT */
+@media (max-width: 767.98px) {
+
+    .about-card,
+    .about-info-card {
+        padding: 25px;
+    }
+
+    .about-card h3 {
+        font-size: 18px;
+    }
+
+    .about-card p {
+        font-size: 12px;
+        line-height: 1.9;
+    }
+
+    .about-info-card {
+        gap: 20px;
+    }
+
+    .info-item {
+        padding-bottom: 17px;
+    }
+
+    .info-item strong {
+        font-size: 12px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 575.98px) {
+
+    .about-card,
+    .about-info-card {
+        padding: 21px;
+        border-radius: 17px;
+    }
+
+    .about-card h3 {
+        font-size: 17px;
+        line-height: 1.5;
+    }
+
+    .about-card p {
+        font-size: 11px;
+        line-height: 1.9;
+    }
+
+    .about-info-card {
+        gap: 17px;
+    }
+
+    .info-item {
+        gap: 8px;
+        padding-bottom: 15px;
+    }
+
+    .info-item strong {
+        font-size: 12px;
+        line-height: 1.7;
+    }
+}
+
+/* =========================================================
+   SKILLS SECTION - RESPONSIVE
+========================================================= */
+
+/* TABLET & BELOW */
+@media (max-width: 991.98px) {
+
+    .skill-card {
+        height: 100%;
+        padding: 25px;
+    }
+
+    .skill-icon {
+        margin-bottom: 20px;
+    }
+
+    .skill-card h3 {
+        font-size: 17px;
+    }
+
+    .skill-card p {
+        min-height: auto;
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+    .skill-tags span {
+        font-size: 10px;
+    }
+}
+
+/* TABLET PORTRAIT */
+@media (max-width: 767.98px) {
+
+    .skill-card {
+        padding: 23px;
+    }
+
+    .skill-icon {
+        margin-bottom: 18px;
+    }
+
+    .skill-card h3 {
+        font-size: 16px;
+    }
+
+    .skill-card p {
+        font-size: 12px;
+    }
+
+    .skill-tags span {
+        padding: 6px 9px;
+        font-size: 10px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 575.98px) {
+
+    .skill-card {
+        height: 100%;
+        padding: 22px;
+        border-radius: 17px;
+    }
+
+    .skill-icon {
+        width: 43px;
+        height: 43px;
+        margin-bottom: 17px;
+    }
+
+    .skill-icon svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    .skill-card h3 {
+        font-size: 15px;
+    }
+
+    .skill-card p {
+        min-height: auto;
+        font-size: 11px;
+        line-height: 1.8;
+    }
+
+    .skill-tags span {
+        padding: 6px 8px;
+        font-size: 9px;
+    }
+}
+
+
+/* =========================================================
+   SKILLS CARD - CENTER ALIGNMENT
+========================================================= */
+
+#skills .row {
+    justify-content: center;
+}
+
+
+/* =========================================================
+   PROJECTS SECTION - RESPONSIVE
+========================================================= */
+
+
+/* TABLET & BELOW */
+@media (max-width: 991.98px) {
+
+    .project-filter {
+        gap: 10px !important;
+        margin-bottom: 28px !important;
+    }
+
+    .filter-btn {
+        min-height: 38px;
+        padding: 9px 16px;
+        font-size: 11px;
+    }
+
+    .project-content {
+        padding: 23px;
+    }
+
+    .project-content h3 {
+        font-size: 18px;
+    }
+
+    .project-content p {
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+    .project-category {
+        font-size: 9px;
+        letter-spacing: 1.3px;
+    }
+
+    .project-tags {
+        gap: 7px;
+        margin-bottom: 20px;
+    }
+
+    .project-tags span {
+        padding: 6px 9px;
+        font-size: 10px;
+    }
+
+    .project-link {
+        font-size: 12px;
+    }
+
+    #additionalProjects {
+        margin-top: 28px !important;
+    }
+}
+
+
+/* TABLET PORTRAIT */
+@media (max-width: 767.98px) {
+
+    .projects-section .section-heading {
+        margin-bottom: 35px;
+    }
+
+    .project-filter {
+        justify-content: center;
+        gap: 9px !important;
+    }
+
+    .filter-btn {
+        min-height: 39px;
+        padding: 9px 17px;
+    }
+
+    .project-content {
+        padding: 22px;
+    }
+
+    .project-image {
+        aspect-ratio: 16 / 10;
+    }
+
+    .project-content h3 {
+        font-size: 17px;
+        margin-bottom: 10px;
+    }
+
+    .project-content p {
+        font-size: 12px;
+        line-height: 1.85;
+        margin-bottom: 17px;
+    }
+
+    .project-tags {
+        margin-bottom: 20px;
+    }
+
+    .project-number {
+        top: 12px;
+        right: 12px;
+        width: 32px;
+        height: 32px;
+    }
+
+    .projects-section .text-center.mt-5 {
+        margin-top: 35px !important;
+    }
+}
+
+
+/* MOBILE */
+@media (max-width: 575.98px) {
+
+    .projects-section .section-heading {
+        margin-bottom: 30px;
+    }
+
+    .project-filter {
+        justify-content: flex-start;
+        gap: 8px !important;
+        margin-bottom: 25px !important;
+    }
+
+    .filter-btn {
+        min-height: 37px;
+        padding: 8px 14px;
+        border-radius: 8px;
+        font-size: 10px;
+    }
+
+    .project-grid {
+        row-gap: 22px !important;
+    }
+
+    .project-content {
+        padding: 20px;
+    }
+
+    .project-image {
+        aspect-ratio: 16 / 10;
+    }
+
+    .project-content h3 {
+        font-size: 17px;
+        line-height: 1.4;
+    }
+
+    .project-content p {
+        font-size: 11px;
+        line-height: 1.85;
+        margin-bottom: 17px;
+    }
+
+    .project-category {
+        font-size: 8px;
+        letter-spacing: 1.2px;
+        margin-bottom: 10px;
+    }
+
+    .project-tags {
+        gap: 6px;
+        margin-bottom: 19px;
+    }
+
+    .project-tags span {
+        padding: 6px 8px;
+        font-size: 9px;
+    }
+
+    .project-link {
+        font-size: 11px;
+    }
+
+    .project-link svg {
+        width: 14px;
+        height: 14px;
+    }
+
+    .project-number {
+        top: 10px;
+        right: 10px;
+        width: 30px;
+        height: 30px;
+        font-size: 10px;
+    }
+
+    .projects-section .text-center.mt-5 {
+        margin-top: 30px !important;
+    }
+
+    #additionalProjects {
+        margin-top: 22px !important;
+    }
+
+    #additionalProjects .row {
+        row-gap: 22px !important;
+    }
+}
+
+
+/* =========================================================
+   CREATIVE WORKS - RESPONSIVE
+========================================================= */
+
+
+/* TABLET & BELOW */
+@media (max-width: 991.98px) {
+
+    .creative-feature-card,
+    .creative-video-card {
+        padding: 27px;
+    }
+
+    .creative-feature-heading h3,
+    .creative-video-card h3 {
+        font-size: 19px;
+    }
+
+    .creative-gallery {
+        gap: 10px;
+    }
+
+    .creative-note {
+        font-size: 10px;
+        line-height: 1.7;
+    }
+
+    .video-placeholder {
+        margin-bottom: 22px;
+    }
+}
+
+
+/* TABLET PORTRAIT */
+@media (max-width: 767.98px) {
+
+    .creative-section .section-heading {
+        margin-bottom: 35px;
+    }
+
+    .creative-feature-card,
+    .creative-video-card {
+        padding: 25px;
+    }
+
+    .creative-feature-heading {
+        gap: 15px;
+        margin-bottom: 22px;
+    }
+
+    .creative-feature-heading h3,
+    .creative-video-card h3 {
+        font-size: 18px;
+    }
+
+    .creative-feature-heading p,
+    .creative-video-card p {
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+    .creative-feature-heading > svg {
+        width: 27px;
+        height: 27px;
+    }
+
+    .creative-gallery {
+        gap: 10px;
+    }
+
+    .video-placeholder {
+        aspect-ratio: 16 / 9;
+    }
+
+}
+
+
+/* MOBILE */
+@media (max-width: 575.98px) {
+
+    .creative-section .section-heading {
+        margin-bottom: 30px;
+    }
+
+    .creative-feature-card,
+    .creative-video-card {
+        padding: 20px;
+        border-radius: 17px;
+    }
+
+    .creative-feature-heading {
+        gap: 10px;
+        margin-bottom: 20px;
+    }
+
+    .creative-feature-heading h3,
+    .creative-video-card h3 {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .creative-feature-heading p,
+    .creative-video-card p {
+        font-size: 11px;
+        line-height: 1.85;
+    }
+
+    .creative-feature-heading > svg {
+        width: 23px;
+        height: 23px;
+    }
+
+    .creative-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 9px;
+    }
+
+    .creative-gallery-item {
+        border-radius: 10px;
+    }
+
+    .creative-note {
+        font-size: 10px;
+        line-height: 1.7;
+    }
+
+    .creative-feature-card .project-link {
+        font-size: 11px;
+    }
+
+    .video-placeholder {
+        aspect-ratio: 16 / 9;
+        margin-bottom: 20px;
+        border-radius: 12px;
+    }
+
+    .video-placeholder svg {
+        width: 40px;
+        height: 40px;
+    }
+
+    .creative-video-card .skill-tags {
+        gap: 7px;
+    }
+
+    .creative-video-card .skill-tags span {
+        font-size: 9px;
+    }
+
+}
+
+
+
+/* =========================================================
+   CENTER LAST CARD
+   PROJECTS & CREATIVE WORKS
+========================================================= */
+
+
+/* =========================================================
+   TABLET
+   Screen: 768px - 991.98px
+========================================================= */
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+
+    /* -----------------------------------------
+       1. MAIN PROJECTS
+    ----------------------------------------- */
+
+    .project-grid > .project-item:last-child:nth-child(odd) {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+
+    /* -----------------------------------------
+       2. ADDITIONAL PROJECTS
+    ----------------------------------------- */
+
+    #additionalProjects .row > div:last-child:nth-child(odd) {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+
+    /* -----------------------------------------
+       3. CREATIVE WORKS
+    ----------------------------------------- */
+
+    .creative-section .row > .col-lg-4 {
+        width: 66.666667%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL TABLET
+   Screen: 576px - 767.98px
+========================================================= */
+
+@media (min-width: 576px) and (max-width: 767.98px) {
+
+    /* Main Projects */
+    .project-grid > .project-item:last-child:nth-child(odd) {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    /* Additional Projects */
+    #additionalProjects .row > div:last-child:nth-child(odd) {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+   Screen: 575.98px and below
+========================================================= */
+
+@media (max-width: 575.98px) {
+
+    /* Keep all cards full width on mobile */
+    .project-grid > .project-item,
+    #additionalProjects .row > div,
+    .creative-section .row > div {
+        width: 100%;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+}
+
+
+/* =========================================================
+   CREATIVE GALLERY - CENTER LAST ITEM
+========================================================= */
+
+@media (max-width: 575.98px) {
+
+    .creative-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* Center the last image when the item count is odd */
+    .creative-gallery-item:last-child:nth-child(odd) {
+        grid-column: 1 / -1;
+        width: 50%;
+        justify-self: center;
+    }
+
+}
+
+
+/* =========================================================
+   CREATIVE VIDEO CARD - RESPONSIVE
+========================================================= */
+
+/* TABLET */
+
+@media (max-width: 767.98px) {
+
+    .creative-video-card {
+        padding: 25px;
+    }
+
+    .creative-video-card .video-player {
+        margin-bottom: 22px;
+        border-radius: 12px;
+    }
+
+    .creative-video-card h3 {
+        font-size: 18px;
+    }
+
+    .creative-video-card p {
+        font-size: 12px;
+        line-height: 1.85;
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 575.98px) {
+
+    .creative-video-card {
+        padding: 20px;
+        border-radius: 17px;
+    }
+
+    .creative-video-card .video-player {
+        aspect-ratio: 4 / 3;
+        margin-bottom: 19px;
+        border-radius: 11px;
+    }
+
+    .creative-video-card h3 {
+        margin-bottom: 10px;
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .creative-video-card p {
+        margin-bottom: 18px;
+        font-size: 11px;
+        line-height: 1.85;
+    }
+
+    .creative-video-card .skill-tags {
+        gap: 7px;
+    }
+
+    .creative-video-card .skill-tags span {
+        padding: 6px 9px;
+        font-size: 9px;
+    }
+
+}
+
+/* =========================================================
+   END OF RESPONSIVE STYLESHEET
+========================================================= */
